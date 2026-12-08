@@ -82,7 +82,7 @@ importers:
         specifier: ^4.1.1
         version: 4.1.1(webpack@5.113.0)
       webpack:
-        specifier: ^5.102.1
+        specifier: ^5.113.0
         version: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(postcss@8.5.34)(webpack-cli@6.0.1)
       webpack-cli:
         specifier: ^6.0.1
